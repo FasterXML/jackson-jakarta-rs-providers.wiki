@@ -10,6 +10,7 @@ Project is licensed under Apache License 2.0 (http://www.apache.org/licenses/LIC
 
 ### Javadocs
 
+* [2.14](http://FasterXML.github.io/jackson-jakarta-rs-providers/javadoc/2.14/)
 * [2.13](http://FasterXML.github.io/jackson-jakarta-rs-providers/javadoc/2.13/)
 
 ## Downloads
