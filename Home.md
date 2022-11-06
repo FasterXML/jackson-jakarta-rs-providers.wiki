@@ -1,6 +1,6 @@
 # Jackson: Jakarta-RS providers module
 
-Note: this is the replacement of older Jackson [JAX-RS Providers](https://github.com/FasterXML/jackson-jaxrs-providers) module, added in Jackson 2.13.
+Note: this is the replacement of older Jackson [JAX-RS Providers](https://github.com/FasterXML/jackson-jaxrs-providers) module, added in Jackson 2.13, to be used with new "Jakarta" variant of Rest Services API. Old version is still provided for old "JAX-RS" API variant.
 
 ## Licensing
 
